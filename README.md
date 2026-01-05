@@ -103,6 +103,11 @@ This refactor focused on **maintainability, clarity, and correctness** rather th
 
 The goal was to leave the project in a clean and understandable state so that any other developer could continue working on it without friction.
 
+### Folder Structure Refactor
+
+Reusable UI components were consolidated under `src/components` to avoid duplication and improve clarity.  
+No routing or page-level components were moved to preserve the existing application flow.
+
 ---
 
 ## 🚀 Technologies Used
